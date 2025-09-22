@@ -1,0 +1,42 @@
+└─$ sudo nmap -sS -sV 10.0.2.15/24 -oN scan_results.txt
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-09-22 12:07 IST
+Nmap scan report for 10.0.2.2
+Host is up (0.0018s latency).
+Not shown: 993 filtered tcp ports (no-response)
+PORT     STATE SERVICE       VERSION
+135/tcp  open  msrpc         Microsoft Windows RPC
+445/tcp  open  microsoft-ds?
+1755/tcp open  tcpwrapped
+1761/tcp open  tcpwrapped
+3580/tcp open  http          National Instruments LabVIEW service locator httpd 1.0.0
+8080/tcp open  http          Embedthis HTTP lib httpd
+9080/tcp open  glrpc?
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port9080-TCP:V=7.95%I=7%D=9/22%Time=68D0EEC7%P=x86_64-pc-linux-gnu%r(Ge
+SF:tRequest,47,"HTTP/1\.1\x20301\x20Moved\x20Permanently\nLocation:\x20abo
+SF:ut:blank\nConnection:\x20close\n")%r(GenericLines,47,"HTTP/1\.1\x20301\
+SF:x20Moved\x20Permanently\nLocation:\x20about:blank\nConnection:\x20close
+SF:\n")%r(HTTPOptions,47,"HTTP/1\.1\x20301\x20Moved\x20Permanently\nLocati
+SF:on:\x20about:blank\nConnection:\x20close\n")%r(RTSPRequest,47,"HTTP/1\.
+SF:1\x20301\x20Moved\x20Permanently\nLocation:\x20about:blank\nConnection:
+SF:\x20close\n")%r(FourOhFourRequest,47,"HTTP/1\.1\x20301\x20Moved\x20Perm
+SF:anently\nLocation:\x20about:blank\nConnection:\x20close\n")%r(SIPOption
+SF:s,47,"HTTP/1\.1\x20301\x20Moved\x20Permanently\nLocation:\x20about:blan
+SF:k\nConnection:\x20close\n");
+MAC Address: 52:55:0A:00:02:02 (Unknown)
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for 10.0.2.3
+Host is up (0.00014s latency).
+Not shown: 999 filtered tcp ports (net-unreach)
+PORT   STATE SERVICE VERSION
+53/tcp open  domain  dnsmasq 2.51
+MAC Address: 52:55:0A:00:02:03 (Unknown)
+
+Nmap scan report for 10.0.2.15
+Host is up (0.0000010s latency).
+All 1000 scanned ports on 10.0.2.15 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 256 IP addresses (3 hosts up) scanned in 134.75 seconds
